@@ -29,9 +29,9 @@ Turn the pump back on once pump is fully immersed.
 
 Stop filling when the water has reached the desired height.
 
-Add 100ml peroxide solution to the water and leave for 30 minutes. This will help to oxygenate the water.
+Add 100ml peroxide solution to the water and leave for 30 minutes. This will help to oxygenate the water. This should be done before plants are added the first time, but does not need to be done every water change.
 
-Add 125ml of each part of the nutrinet solution and allow to circulate for 30 minutes before testing the concentration.
+Add 125ml of each part of the nutrient solution and allow to circulate for 30 minutes before testing the concentration.
 
 You may need to either add more water to dilute or add more nutrient solution to achieve your desired nutrient concentration. Wait 30 minutes then test again.
 
