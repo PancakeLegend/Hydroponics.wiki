@@ -15,7 +15,7 @@ Tilt bottom rack forward and to the side then forward to drain as much water as 
 
 Empty the water in from the reservoir. If it is necessary to remove the reservoir you will need to disconnect the pump from the feeder tube.
 
-If the inside of the reservoir is slimey, wipe the surface with a wet, clean rag and rinse with water.
+If the inside of the reservoir is slimy, wipe the surface with a wet, clean rag and rinse with water.
 
 ## To refill with water
 
@@ -35,4 +35,4 @@ Add 125ml of each part of the nutrinet solution and allow to circulate for 30 mi
 
 You may need to either add more water to dilute or add more nutrient solution to achieve your desired nutrient concentration. Wait 30 minutes then test again.
 
-Log the pH levels, nutrient levels and ammounts of added.
+Log the pH levels, nutrient levels and amounts of added.
