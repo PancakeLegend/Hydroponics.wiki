@@ -10,7 +10,7 @@ Plan, with lighting components overlaid on the pipes. The plants are arranged wi
 
 
 ![Heat forming pipes](https://i.imgur.com/0FDGNah.jpg)
-Heat forming the PVC with a heat gun and a plunger so that the hole cuts in the top don't extend down the sides.
+The 90mm PVC pipes were heat formed with a heat gun and a plunger so that the hole cuts in the top don't extend down the sides. This was done to minimize the amount of light that could enter the tubes. Reducing the exposure of the water to light minimizes algae growth.
 
 
 ![Corner plumbing](https://i.imgur.com/oK0H6z1.jpg)
@@ -31,3 +31,6 @@ One of 2 light arrays assembled. It took several hours to solder and assemble ea
 
 ![Lighting test](https://i.imgur.com/AzeArqn.jpg)
  Both lighting arrays assembled and tested. The system is powered by an ATX power supply.
+
+![First time lit](https://i.imgur.com/HSzcd0q.jpg)
+The first time lit up.
