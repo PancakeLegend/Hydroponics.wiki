@@ -13,7 +13,7 @@ Remove lower tube drain extension from the outlet of the lower rack.
 
 Tilt bottom rack forward and to the side then forward to drain as much water as is reasonable into the reservoir.
 
-Empty the water in from the reservoir. If it is necessary to remove the reservoir you will need to disconnect the pump from the feeder tube.
+Empty the water in from the reservoir. If it is necessary to remove the reservoir you may need to disconnect the pump from the feeder tube.
 
 If the inside of the reservoir is slimy, wipe the surface with a wet, clean rag and rinse with water.
 
