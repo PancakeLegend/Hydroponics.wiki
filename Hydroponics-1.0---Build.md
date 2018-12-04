@@ -34,3 +34,9 @@ One of 2 light arrays assembled. It took several hours to solder and assemble ea
 
 ![First time lit](https://i.imgur.com/HSzcd0q.jpg)
 The first time lit up.
+
+![Glamour shot](https://i.imgur.com/YwUQSKt.jpg)
+It all coming together well. Next up: Plants
+
+![Adding sensors](https://i.imgur.com/NhrtsSc.jpg)
+Adding sensors for CO2 , humidity and temperature.
