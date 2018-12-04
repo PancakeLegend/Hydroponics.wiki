@@ -16,6 +16,8 @@ The 90mm PVC pipes were heat formed with a heat gun and a plunger so that the ho
 ![Corner plumbing](https://i.imgur.com/oK0H6z1.jpg)
 Each level has a corner piece like this. The divider in the middle is there so that the water enters from the top on one side, travels around the tube, and exits through the drain the on the other side. The drain has an adjustable collar so that the water level in the tubes can be controlled.
 
+![Reflective lining](https://i.imgur.com/q5w6C9G.jpg)
+The vending machine was lined with reflective sarking to improve the efficiency of the lighting.
 
 ![Pipe racks in place](https://i.imgur.com/PuSS9cu.jpg)
 Coming together. It was designed it in such a way that the pipe trays can be easily removed for maintenance without interference by the lighting. Even during the build this proved to be an excellent feature.
